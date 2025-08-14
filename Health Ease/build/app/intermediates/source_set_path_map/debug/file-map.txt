@@ -1,0 +1,29 @@
+com.example.my_app-core-runtime-2.2.0-0 C:\Users\rithi\.gradle\caches\8.9\transforms\0119e1ba685c3ffde97a401b7eead87d\transformed\core-runtime-2.2.0\res
+com.example.my_app-jetified-core-ktx-1.13.1-1 C:\Users\rithi\.gradle\caches\8.9\transforms\031f76830406b56213a0a4c0d4cefacf\transformed\jetified-core-ktx-1.13.1\res
+com.example.my_app-jetified-lifecycle-process-2.7.0-2 C:\Users\rithi\.gradle\caches\8.9\transforms\060306dd41454684c25abafe73fd7e92\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.my_app-jetified-annotation-experimental-1.4.0-3 C:\Users\rithi\.gradle\caches\8.9\transforms\1fcaca8633c0672e1c662549cd2e40c4\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.my_app-jetified-window-1.2.0-4 C:\Users\rithi\.gradle\caches\8.9\transforms\20d9f2836cb4180dce3bf7375172e7fb\transformed\jetified-window-1.2.0\res
+com.example.my_app-lifecycle-runtime-2.7.0-5 C:\Users\rithi\.gradle\caches\8.9\transforms\27ea6cc1e4514affab5a85fa9bd166d2\transformed\lifecycle-runtime-2.7.0\res
+com.example.my_app-jetified-lifecycle-viewmodel-savedstate-2.7.0-6 C:\Users\rithi\.gradle\caches\8.9\transforms\3db9906c092d633c3a322bb59d028bbe\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.my_app-jetified-lifecycle-livedata-core-ktx-2.7.0-7 C:\Users\rithi\.gradle\caches\8.9\transforms\3e6203cf8d91038402d23a488cc7e6d5\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.my_app-lifecycle-livedata-core-2.7.0-8 C:\Users\rithi\.gradle\caches\8.9\transforms\5bc3f2f71b6e4dd80f8f3a6155874434\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.my_app-jetified-window-java-1.2.0-9 C:\Users\rithi\.gradle\caches\8.9\transforms\5dc9b93cccbc2b29cd2ff1e68d4bfdd8\transformed\jetified-window-java-1.2.0\res
+com.example.my_app-core-1.13.1-10 C:\Users\rithi\.gradle\caches\8.9\transforms\5e11d98eb880a1648abf80188a8a2914\transformed\core-1.13.1\res
+com.example.my_app-lifecycle-viewmodel-2.7.0-11 C:\Users\rithi\.gradle\caches\8.9\transforms\6c1e83f50bf31b82c83f1fb4a2d7e640\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.my_app-jetified-activity-1.8.1-12 C:\Users\rithi\.gradle\caches\8.9\transforms\8880fae4feb62ddb8c80d74a437d39f1\transformed\jetified-activity-1.8.1\res
+com.example.my_app-jetified-startup-runtime-1.1.1-13 C:\Users\rithi\.gradle\caches\8.9\transforms\89493655dd89ae2e6956b7e9263e76d5\transformed\jetified-startup-runtime-1.1.1\res
+com.example.my_app-lifecycle-livedata-2.7.0-14 C:\Users\rithi\.gradle\caches\8.9\transforms\9200a191ad1b066f49e4dbbede402feb\transformed\lifecycle-livedata-2.7.0\res
+com.example.my_app-fragment-1.7.1-15 C:\Users\rithi\.gradle\caches\8.9\transforms\a00c891b94f46abb82fc6939ceddaa34\transformed\fragment-1.7.1\res
+com.example.my_app-jetified-profileinstaller-1.3.1-16 C:\Users\rithi\.gradle\caches\8.9\transforms\a0a259061c896b596284bbbb7cea3d50\transformed\jetified-profileinstaller-1.3.1\res
+com.example.my_app-browser-1.8.0-17 C:\Users\rithi\.gradle\caches\8.9\transforms\a884d2c0a47c0bedc487cb9d06a237b9\transformed\browser-1.8.0\res
+com.example.my_app-jetified-core-1.0.0-18 C:\Users\rithi\.gradle\caches\8.9\transforms\be2ed2b8dc79c135fb10d348af754377\transformed\jetified-core-1.0.0\res
+com.example.my_app-jetified-tracing-1.2.0-19 C:\Users\rithi\.gradle\caches\8.9\transforms\d9375c02abbc4892fe7686899f093c63\transformed\jetified-tracing-1.2.0\res
+com.example.my_app-jetified-savedstate-1.2.1-20 C:\Users\rithi\.gradle\caches\8.9\transforms\e035ab50394469c1d089530f536a4e87\transformed\jetified-savedstate-1.2.1\res
+com.example.my_app-debug-21 D:\devforge hackathon\Healthcare App\Health Ease\android\app\src\debug\res
+com.example.my_app-main-22 D:\devforge hackathon\Healthcare App\Health Ease\android\app\src\main\res
+com.example.my_app-pngs-23 D:\devforge hackathon\Healthcare App\Health Ease\build\app\generated\res\pngs\debug
+com.example.my_app-resValues-24 D:\devforge hackathon\Healthcare App\Health Ease\build\app\generated\res\resValues\debug
+com.example.my_app-packageDebugResources-25 D:\devforge hackathon\Healthcare App\Health Ease\build\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.my_app-packageDebugResources-26 D:\devforge hackathon\Healthcare App\Health Ease\build\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.my_app-merged_res-27 D:\devforge hackathon\Healthcare App\Health Ease\build\app\intermediates\merged_res\debug
+com.example.my_app-packaged_res-28 D:\devforge hackathon\Healthcare App\Health Ease\build\url_launcher_android\intermediates\packaged_res\debug

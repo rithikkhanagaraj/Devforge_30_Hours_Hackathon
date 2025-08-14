@@ -1,0 +1,106 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run
+
+## exception
+
+_TypeError: type 'Null' is not a subtype of type 'String' in type cast
+
+```
+#0      Plugin._getDefaultPackageForPlatform (package:flutter_tools/src/plugins.dart:374:71)
+#1      new Plugin._fromMultiPlatformYaml (package:flutter_tools/src/plugins.dart:181:38)
+#2      new Plugin.fromYaml (package:flutter_tools/src/plugins.dart:80:21)
+#3      _pluginFromPackage (package:flutter_tools/src/flutter_plugins.dart:77:17)
+<asynchronous suspension>
+#4      findPlugins (package:flutter_tools/src/flutter_plugins.dart:118:28)
+<asynchronous suspension>
+#5      generateMainDartWithPluginRegistrant (package:flutter_tools/src/flutter_plugins.dart:1701:32)
+<asynchronous suspension>
+#6      DartPluginRegistrantTarget.build (package:flutter_tools/src/build_system/targets/dart_plugin_registrant.dart:45:5)
+<asynchronous suspension>
+#7      _BuildInstance._invokeInternal (package:flutter_tools/src/build_system/build_system.dart:876:9)
+<asynchronous suspension>
+#8      Future.wait.<anonymous closure> (dart:async/future.dart:528:21)
+<asynchronous suspension>
+#9      _BuildInstance.invokeTarget (package:flutter_tools/src/build_system/build_system.dart:814:32)
+<asynchronous suspension>
+#10     FlutterBuildSystem.buildIncremental (package:flutter_tools/src/build_system/build_system.dart:712:16)
+<asynchronous suspension>
+#11     ResidentRunner.runSourceGenerators (package:flutter_tools/src/resident_runner.dart:1212:18)
+<asynchronous suspension>
+#12     HotRunner.run (package:flutter_tools/src/run_hot.dart:397:7)
+<asynchronous suspension>
+#13     RunCommand.runCommand (package:flutter_tools/src/commands/run.dart:925:27)
+<asynchronous suspension>
+#14     FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1558:27)
+<asynchronous suspension>
+#15     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#16     CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+<asynchronous suspension>
+#17     FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:496:9)
+<asynchronous suspension>
+#18     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#19     FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:431:5)
+<asynchronous suspension>
+#20     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:98:11)
+<asynchronous suspension>
+#21     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#22     main (package:flutter_tools/executable.dart:99:3)
+<asynchronous suspension>
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.29.3, on Microsoft Windows [Version 10.0.26100.3915], locale en-IN) [289ms]
+    [32m•[39m Flutter version 3.29.3 on channel stable at C:\flutter\flutter
+    [32m•[39m Upstream repository https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision ea121f8859 (3 weeks ago), 2025-04-11 19:10:07 +0000
+    [32m•[39m Engine revision cf56914b32
+    [32m•[39m Dart version 3.7.2
+    [32m•[39m DevTools version 2.42.3
+
+[32m[✓][39m Windows Version (Windows 11 or higher, 24H2, 2009) [2.1s]
+
+[32m[✓][39m Android toolchain - develop for Android devices (Android SDK version 35.0.1) [1,580ms]
+    [32m•[39m Android SDK at C:\Users\santh\AppData\Local\Android\sdk
+    [32m•[39m Platform android-35, build-tools 35.0.1
+    [32m•[39m Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    [32m•[39m Java version OpenJDK Runtime Environment (build 21.0.6+-13355223-b631.42)
+    [32m•[39m All Android licenses accepted.
+
+[32m[✓][39m Chrome - develop for the web [6ms]
+    [32m•[39m Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[31m[✗][39m Visual Studio - develop Windows apps [6ms]
+    [31m✗[39m Visual Studio not installed; this is necessary to develop Windows apps.
+      Download at https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++" workload, including all of its default components
+
+[32m[✓][39m Android Studio (version 2024.3) [4ms]
+    [32m•[39m Android Studio at C:\Program Files\Android\Android Studio
+    [32m•[39m Flutter plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/9212-flutter
+    [32m•[39m Dart plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/6351-dart
+    [32m•[39m Java version OpenJDK Runtime Environment (build 21.0.6+-13355223-b631.42)
+
+[32m[✓][39m Connected device (4 available) [240ms]
+    [32m•[39m SM G781B (mobile) • RZCT804EKZK • android-arm64  • Android 13 (API 33)
+    [32m•[39m Windows (desktop) • windows     • windows-x64    • Microsoft Windows [Version 10.0.26100.3915]
+    [32m•[39m Chrome (web)      • chrome      • web-javascript • Google Chrome 135.0.7049.115
+    [32m•[39m Edge (web)        • edge        • web-javascript • Microsoft Edge 135.0.3179.98
+
+[32m[✓][39m Network resources [740ms]
+    [32m•[39m All expected network resources are available.
+
+[33m![39m Doctor found issues in 1 category.
+```
